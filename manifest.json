@@ -1,0 +1,21 @@
+{
+  "generatedAt": "2026-12-03T09:51:49.670Z",
+  "sdk_version": "3.17.0",
+  "total": 1,
+  "public": 1,
+  "gated": 0,
+  "by_tier": {
+    "api_public": 1
+  },
+  "notebooks": [
+    {
+      "route": "/qcos/tutorials/hiq-walkthrough",
+      "title": "HiQ walk-through: write, check and run a program",
+      "notebook": "qcos/tutorials/hiq-walkthrough.ipynb",
+      "tier": "api_public",
+      "visibility": "public",
+      "cells": 6,
+      "colab_url": "https://colab.research.google.com/github/softquantus/notebooks/blob/main/qcos/tutorials/hiq-walkthrough.ipynb"
+    }
+  ]
+}
